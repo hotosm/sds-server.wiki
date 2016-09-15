@@ -140,7 +140,7 @@ Create a admin user in the database:
 
 Test the application (still in the hotosm-sds-server-9e03e51 folder):
 
-  # rails server -e production
+    # rails server -e production
 
 # Configure Passenger
 
